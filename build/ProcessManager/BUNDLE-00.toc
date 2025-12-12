@@ -1,0 +1,3 @@
+([('ProcessManager',
+   '/Users/david/Documents/Dev/proccess_in_my_mac/dist/ProcessManager',
+   'EXECUTABLE')],)
